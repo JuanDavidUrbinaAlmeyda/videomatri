@@ -1,0 +1,17 @@
+# Dependencias (se reinstalan con `npm install` dentro de video/)
+node_modules/
+
+# Renders finales: se regeneran y superan el límite de 100 MB de GitHub
+video/out/*.mp4
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*

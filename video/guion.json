@@ -1,0 +1,25 @@
+[
+  {"id": "a01", "escena": 1, "voz": "A", "media": ["tablero"], "texto": "Atención, por favor. Pasajeros del vuelo L J veinte veintiséis, con destino Felices para Siempre: favor acercarse a la puerta de embarque número ocho."},
+  {"id": "a02", "escena": 1, "voz": "A", "media": ["tablero", "V01"], "texto": "Este vuelo lleva cuatro años, cuatro meses y ocho días preparándose. Hoy, por fin, despega."},
+
+  {"id": "a03", "escena": 2, "voz": "A", "media": ["V01", "F16", "F10", "F29", "F34"], "texto": "Bienvenidos a bordo. Los acompaña nuestro jefe de cabina, Buster, que conoce esta historia mejor que nadie."},
+  {"id": "a04", "escena": 2, "voz": "A", "media": ["F35", "F22", "V04"], "texto": "Abróchense el cinturón, pónganse cómodos y, si en algún momento se les escapa una lágrima, tranquilos: en este vuelo está permitido."},
+
+  {"id": "c01", "escena": 3, "voz": "C", "media": ["despegue", "F09"], "texto": "Buenas noches, les habla su capitán. Toda gran historia tiene un punto de partida. La de ellos comenzó en la Secretaría de Educación."},
+  {"id": "c02", "escena": 3, "voz": "C", "media": ["F09", "F38", "F06"], "texto": "Dos licenciados que llegaron a trabajar y, sin buscarlo, se encontraron."},
+  {"id": "c03", "escena": 3, "voz": "C", "media": ["F38", "V08", "despegue"], "texto": "El treinta de julio de dos mil veintidós decidieron volar juntos. Autorizado el despegue."},
+
+  {"id": "a05", "escena": 4, "voz": "A", "media": ["F08", "F23", "F27", "V12", "F31", "F15", "F02", "F12", "F14", "F20"], "texto": "Hemos alcanzado la altura de crucero. Por la ventanilla pueden ver las escalas de este viaje: paseos, conciertos, tardes de estadio y celebraciones. Lugares distintos, y siempre la misma compañía."},
+  {"id": "a06", "escena": 4, "voz": "A", "media": ["F13", "F28", "F37", "F16"], "texto": "En el camino descubrieron cuánto se parecen. Los dos son los hijos menores. Los dos tienen tres sobrinos. Los dos llevan a su mamá muy cerca del corazón. Y a los dos los derrite un perrito."},
+  {"id": "a07", "escena": 4, "voz": "A", "media": ["F17", "F33", "F05"], "texto": "Y también lo que los hace distintos: uno es distraído, el otro está pendiente de todo; a uno le gusta cocinar, y al otro, comer. Así, sin proponérselo, se completan."},
+  {"id": "c04", "escena": 4, "voz": "C", "media": ["F19", "F07", "F25", "V06", "F03"], "texto": "En marzo de dos mil veinticinco, el viaje encontró su hogar. Una sola casa, una sola familia, y Buster, claro, con el mejor puesto."},
+
+  {"id": "c05", "escena": 5, "voz": "C", "media": ["nubes", "F11", "sobre-las-nubes", "fotos-papas"], "texto": "Como en todo viaje largo, también hubo cielos nublados. Y aprendieron que las turbulencias se atraviesan mejor tomados de la mano."},
+
+  {"id": "c06", "escena": 6, "voz": "C", "media": ["V03", "V02", "V10", "F04"], "texto": "Les habla su capitán, con un anuncio importante. Una noche, a Liseth la esperaba una sorpresa: un camino de pétalos, velas, serenata y toda la familia reunida."},
+  {"id": "c07", "escena": 6, "voz": "C", "media": ["F26", "F21", "F36"], "texto": "Jhon tenía una sola pregunta. Y la respuesta es la razón por la que hoy estamos todos aquí."},
+
+  {"id": "a08", "escena": 7, "voz": "A", "media": ["descenso", "V05", "F32", "F24"], "texto": "Señores pasajeros, iniciamos el descenso. Hora local: ocho de diciembre de dos mil veintiséis. Las condiciones son perfectas para celebrar el amor."},
+  {"id": "c08", "escena": 7, "voz": "C", "media": ["aterrizaje"], "texto": "Tripulación, prepararse para el aterrizaje."},
+  {"id": "a09", "escena": 7, "voz": "A", "media": ["aterrizaje", "tablero-llegadas"], "texto": "Bienvenidos a su destino: Felices para Siempre. Señoras y señores, pónganse de pie y démosles la bienvenida a los novios: ¡Liseth y Jhon!"}
+]
